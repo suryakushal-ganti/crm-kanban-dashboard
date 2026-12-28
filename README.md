@@ -145,9 +145,27 @@ policy examples (admin/manager see all; members see own + team records).
 Vanilla HTML/CSS/JavaScript (this MVP) · Node (verification script) ·
 Postgres/Supabase schema design (`docs/schema.sql`)
 
-## Roadmap
+## Roadmap / Suggestions
 
-1. **Backend:** Supabase/Postgres using `docs/schema.sql`, Auth + RLS, realtime stage updates
+1. **Connect the backend to Supabase (Postgres) for data integrity.**
+   The demo currently keeps state in the browser (`localStorage`), which is
+   fine for a portfolio demo but not for a real team: data can diverge
+   between users, be lost when browser storage is cleared, and has no
+   server-side validation. The suggested production step is to connect this
+   frontend to a Supabase backend using `docs/schema.sql`, so the database —
+   not the browser — becomes the single source of truth:
+   - **Referential integrity:** foreign keys between companies, contacts,
+     deals and tasks, so records cannot point at deleted or missing parents
+   - **Constraints and validation:** stage probabilities, money as integer
+     cents, required owners/dates enforced in Postgres, not only in the UI
+   - **Auth + Row Level Security:** Supabase Auth with RLS policies
+     (admin/manager see all; members see own + team records), so access
+     control is enforced server-side
+   - **Consistency:** transactions for multi-record changes (e.g. converting
+     a lead to a contact + deal), plus `deal_stage_history` and an audit log
+     for a trustworthy funnel and forecast
+   - **Realtime + backups:** realtime stage updates across users, with
+     managed backups instead of per-browser storage
 2. **Quotes UI:** quote builder from a deal, product catalog, PDF export
 3. **Import/export:** CSV import with column mapping, per-module export
 4. **Automations:** trigger → condition → action rules with run history
