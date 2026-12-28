@@ -1,6 +1,6 @@
-# Pipeline CRM — Kanban Dashboard
+# CRM
 
-A clean-room CRM dashboard built as a personal portfolio project: deals Kanban
+A clean-room CRM built as a personal portfolio project: deals Kanban
 with drag-and-drop, probability-weighted forecasting, funnel reporting, and
 global search — in vanilla HTML/CSS/JS with zero dependencies and no build step.
 
@@ -74,7 +74,7 @@ deal carries a stage probability, so the forecast is arithmetic, not optimism.
   products, custom fields, email templates, automations, import/export, API keys,
   webhooks, audit log, consent/data-requests/TOTP
 - **Custom report builder** — metric × grouping chart with saved reports;
-  notifications panel; role switcher (own/team/all visibility); create-record modal
+  notifications panel; collapsible independently-scrolling sidebar; create-record modal
 - Demo mutations persist in `localStorage` (Reset demo data in the sidebar)
 - Dark, responsive UI; works fully offline (no CDNs, charts are hand-rolled)
 
