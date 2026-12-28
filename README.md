@@ -1,7 +1,5 @@
 # Pipeline CRM — Kanban Dashboard
 
-**Live demo:** https://suryakushal-ganti.github.io/crm-kanban-dashboard/
-
 A clean-room CRM dashboard built as a personal portfolio project: deals Kanban
 with drag-and-drop, probability-weighted forecasting, funnel reporting, and
 global search — in vanilla HTML/CSS/JS with zero dependencies and no build step.
@@ -64,7 +62,20 @@ deal carries a stage probability, so the forecast is arithmetic, not optimism.
 - **Tasks** — Overdue / Today / Upcoming / Done grouping, priority, toggle complete
 - **Reports** — stage funnel conversion (step + overall) and an owner leaderboard
   ranked by weighted forecast
-- **Global search** — `Ctrl+K` command palette across companies, contacts and deals
+- **Global search** — `Ctrl+K` command palette across companies, contacts, deals and modules
+- **Multiple pipelines** — Core / Enterprise / SMB / Partner switcher, Kanban + list
+  view, saved views
+- **Record detail drawer** — click any deal/company/contact for Overview, activity
+  timeline, Notes, Files and Email tabs
+- **Lead Inbox** — scored inbound leads, qualify and convert to contact
+- **Newsletter** — subscribers, lists and consent status
+- **Careers** — applications inbox with hiring-stage pipeline
+- **Quotes, Settings, Privacy & Security** — teams/users, roles & permissions,
+  products, custom fields, email templates, automations, import/export, API keys,
+  webhooks, audit log, consent/data-requests/TOTP
+- **Custom report builder** — metric × grouping chart with saved reports;
+  notifications panel; role switcher (own/team/all visibility); create-record modal
+- Demo mutations persist in `localStorage` (Reset demo data in the sidebar)
 - Dark, responsive UI; works fully offline (no CDNs, charts are hand-rolled)
 
 Demo dataset: 14 companies · 20 contacts · 24 deals · 12 tasks, with task/deal
