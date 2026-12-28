@@ -1,5 +1,7 @@
 # Pipeline CRM — Kanban Dashboard
 
+**Live demo:** https://suryakushal-ganti.github.io/crm-kanban-dashboard/
+
 A clean-room CRM dashboard built as a personal portfolio project: deals Kanban
 with drag-and-drop, probability-weighted forecasting, funnel reporting, and
 global search — in vanilla HTML/CSS/JS with zero dependencies and no build step.
