@@ -4,6 +4,7 @@
 
 **Live demo:** https://suryakushal-ganti.github.io/crm-kanban-dashboard/
 **Repo:** https://github.com/suryakushal-ganti/crm-kanban-dashboard
+**Portfolio:** https://suryakushal.com
 
 A clean-room CRM built as a personal portfolio project — a revenue operating
 system, not just a record-keeper. It tells you which deals are lying (a
